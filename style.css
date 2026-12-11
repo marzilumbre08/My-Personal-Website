@@ -1,0 +1,1423 @@
+/* HOME CONTENT HERE::::::::::: */
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* HOME SECTION */
+.home {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 10%;
+    background-color: #fff5f5;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HOME CONTENT */
+.home-content {
+    max-width: 900px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    column-gap: 30px;
+    align-items: center;
+}
+
+/* MAIN HEADING */
+.home-content h1 {
+    grid-column: 1 / -1;
+    color: #800000;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* SUBHEADING */
+.home-content h3 {
+    grid-column: 1 / -1;
+    color: #a52a2a;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* PROFILE PICTURE */
+.pp {
+    grid-column: 1;
+    grid-row: 3 / 5;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 25%;
+    display: block;
+    border: 3px solid #a52a2a;
+    box-shadow: 0 5px 15px rgba(128, 0, 0, 0.15);
+    margin: 0 auto;
+}
+
+/* PARAGRAPH */
+.home-content p {
+    grid-column: 2;
+    color: #634444;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+    text-align: left;
+}
+
+/* PROFILE BUTTON */
+.btn {
+    grid-column: 2;
+    justify-self: start;
+    display: block;
+    width: fit-content;
+    margin: 20px 0;
+    padding: 11px 30px;
+    background-color: #800000;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.btn:hover {
+    background-color: #ff6b81;
+    color: #800000;
+    transform: scale(1.15);
+    box-shadow: 0 5px 15px rgba(128, 0, 0, 0.2);
+}
+
+/* BUTTON CLICK */
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .home {
+        padding: 40px 6%;
+    }
+
+    .home-content {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-content h3 {
+        font-size: 16px;
+    }
+
+    .home-content p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .pp {
+        width: 180px;
+        height: 180px;
+        margin: 20px auto;
+    }
+
+    .btn {
+        margin: 15px auto;
+    }
+}
+
+/* PROFILE CONT HERE:::::::::::::;*/
+
+/* PROFILE PAGE */
+.profile {
+    background-color: #fff5f5;
+    min-height: 100vh;
+    padding: 50px 10%;
+    font-family: 'Poppins', sans-serif;
+    color: #3d1717;
+}
+
+/* Main profile container */
+.prof-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 50px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #f0cccc;
+    box-shadow: 0 5px 20px rgba(128, 0, 0, 0.08);
+}
+
+/* Main heading */
+.prof-page h1 {
+    color: #800000;
+    font-size: 36px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #a52a2a;
+}
+
+/* Paragraphs */
+.prof-page p {
+    color: #634444;
+    font-size: 14px;
+    line-height: 2;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* Short Description heading */
+.prof-page h3 {
+    color: #800000;
+    font-size: 23px;
+    font-weight: 700;
+    margin-top: 35px;
+    margin-bottom: 18px;
+    padding-left: 15px;
+    border-left: 5px solid #ff6b81;
+}
+
+/* Short Description paragraph */
+.prof-page h3 + p {
+    background-color: #fff5f5;
+    border-left: 4px solid #a52a2a;
+    border-radius: 10px;
+    padding: 22px 25px;
+    color: #634444;
+    font-style: italic;
+    line-height: 2;
+    margin-bottom: 0;
+}
+
+/* Hover effect */
+.prof-page {
+    transition: all 0.3s ease;
+}
+
+.prof-page:hover {
+    box-shadow: 0 10px 25px rgba(128, 0, 0, 0.13);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .profile {
+        padding: 30px 5%;
+    }
+
+    .prof-page {
+        padding: 25px;
+    }
+
+    .prof-page h1 {
+        font-size: 30px;
+    }
+
+    .prof-page h3 {
+        font-size: 20px;
+    }
+
+    .prof-page p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .prof-page h3 + p {
+        padding: 18px;
+    }
+}
+
+/* INTERESTS HERE:::::::*/
+
+
+/* HOBBIES & INTERESTS PAGE */
+.interests {
+    background-color: #fff5f5;
+    min-height: 100vh;
+    padding: 50px 8%;
+    font-family: 'Poppins', sans-serif;
+    color: #3d1717;
+}
+
+/* Main Container */
+.inte-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Main Heading */
+.inte-page h1 {
+    grid-column: 1 / -1;
+    color: #800000;
+    font-size: 36px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Introduction */
+.inte-page > p {
+    grid-column: 1 / -1;
+    color: #634444;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Individual Cards */
+.inte-page .card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #f0cccc;
+    border-top: 5px solid #a52a2a;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.07);
+    transition: all 0.3s ease;
+}
+
+.inte-page .card:hover {
+    transform: translateY(-8px);
+    border-top-color: #ff6b81;
+    box-shadow: 0 10px 20px rgba(128, 0, 0, 0.13);
+}
+
+/* Card Headings */
+.inte-page .card h2 {
+    color: #800000;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffe0e0;
+}
+
+/* Card Descriptions */
+.inte-page .card p {
+    color: #634444;
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+/* Card Images */
+.inte-page .card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    border: 2px solid #ffe0e0;
+    box-shadow: 0 4px 10px rgba(128, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.inte-page .card img:hover {
+    transform: scale(1.04);
+    border-color: #a52a2a;
+    box-shadow: 0 6px 15px rgba(128, 0, 0, 0.15);
+}
+
+/* Responsive Design - Tablet */
+@media (max-width: 1000px) {
+    .inte-page {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .inte-page .card img {
+        height: 200px;
+    }
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 600px) {
+    .interests {
+        padding: 35px 5%;
+    }
+
+    .inte-page {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .inte-page h1 {
+        font-size: 30px;
+    }
+
+    .inte-page > p {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .inte-page .card {
+        padding: 22px;
+    }
+
+    .inte-page .card h2 {
+        font-size: 17px;
+    }
+
+    .inte-page .card p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .inte-page .card img {
+        height: 230px;
+    }
+}
+
+
+
+/* MEMORIES HERE::::::::::::::*/ 
+
+/* MEMORIES PAGE */
+.memories {
+    background-color: #fff5f5;
+    padding: 50px 8% 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main heading */
+.memo-page {
+    max-width: 1200px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.memo-page h1 {
+    color: #800000;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.memo-page > p {
+    color: #634444;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Memory description cards */
+/* MEMORY CARDS ONLY */
+.memory-content .card {
+    max-width: 1200px;
+    margin: 30px auto 20px;
+    padding: 28px 32px;
+    background-color: white;
+    border: 1px solid #f0cccc;
+    border-left: 6px solid #a52a2a;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.08);
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.memory-content .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(128, 0, 0, 0.13);
+}
+
+.memory-content .card h2 {
+    color: #800000;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.memory-content .card p {
+    color: #634444;
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: left;
+    margin: 0;
+}
+
+/* Photo gallery layout */
+.bag-pics,
+.man-pics,
+.ek-pics {
+    max-width: 1200px;
+    margin: 0 auto 50px;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #f0cccc;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.07);
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Gallery images */
+.bag-pics img,
+.man-pics img,
+.ek-pics img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #ffe0e0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Clickable gallery images */
+.bag-pics a,
+.man-pics a,
+.ek-pics a {
+    display: block;
+    text-decoration: none;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.bag-pics a img,
+.man-pics a img,
+.ek-pics a img {
+    display: block;
+    width: 100%;
+}
+
+/* Image hover effect */
+.bag-pics img:hover,
+.man-pics img:hover,
+.ek-pics img:hover {
+    transform: scale(1.04);
+    border-color: #a52a2a;
+    box-shadow: 0 6px 15px rgba(128, 0, 0, 0.2);
+    z-index: 1;
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+    .bag-pics,
+    .man-pics,
+    .ek-pics {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .bag-pics img,
+    .man-pics img,
+    .ek-pics img {
+        height: 190px;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .memories {
+        padding: 35px 5% 15px;
+    }
+
+    .memo-page h1 {
+        font-size: 29px;
+    }
+
+    .memo-page > p {
+        font-size: 13px;
+    }
+
+    .card {
+        padding: 20px;
+        margin: 20px auto 15px;
+    }
+
+    .card h2 {
+        font-size: 19px;
+    }
+
+    .card p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .bag-pics,
+    .man-pics,
+    .ek-pics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 10px;
+        margin-bottom: 35px;
+    }
+
+    .bag-pics img,
+    .man-pics img,
+    .ek-pics img {
+        height: 150px;
+    }
+}
+
+/* TALENTS HERE:::::::::::::::; */
+
+/* SKILLS AND TALENTS PAGE */
+#talents {
+    background-color: #fff5f5;
+    min-height: 100vh;
+    padding: 50px 8%;
+    font-family: 'Poppins', sans-serif;
+    color: #3d1717;
+}
+
+/* Main heading */
+#talents h1 {
+    color: #800000;
+    font-size: 36px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Introduction */
+#talents .section-intro {
+    color: #634444;
+    font-size: 14px;
+    line-height: 1.9;
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+/* Skills grid */
+#talents .skills-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Individual skill cards */
+#talents .card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #f0cccc;
+    border-top: 5px solid #a52a2a;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.07);
+    transition: all 0.3s ease;
+}
+
+/* Card hover effect */
+#talents .card:hover {
+    transform: translateY(-8px);
+    border-top-color: #ff6b81;
+    box-shadow: 0 10px 22px rgba(128, 0, 0, 0.15);
+}
+
+/* Card headings */
+#talents .card h2 {
+    color: #800000;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffe0e0;
+}
+
+/* Card descriptions */
+#talents .card p {
+    color: #634444;
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: left;
+    margin: 0;
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+    #talents .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    #talents {
+        padding: 35px 5%;
+    }
+
+    #talents h1 {
+        font-size: 29px;
+    }
+
+    #talents .section-intro {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    #talents .skills-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #talents .card {
+        padding: 22px;
+    }
+
+    #talents .card h2 {
+        font-size: 17px;
+    }
+
+    #talents .card p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+}
+
+
+/* ACHIENVEMENTS */
+
+/* ACHIEVEMENTS PAGE */
+#achievements {
+    background-color: #fff5f5;
+    min-height: 100vh;
+    padding: 50px 8%;
+    font-family: 'Poppins', sans-serif;
+    color: #3d1717;
+}
+
+/* Main heading */
+#achievements h1 {
+    color: #800000;
+    font-size: 36px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Introduction */
+#achievements .section-intro {
+    color: #634444;
+    font-size: 14px;
+    line-height: 1.9;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+/* Achievement grid */
+#achievements .skills-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Achievement cards */
+#achievements .skills-container .card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #f0cccc;
+    border-left: 5px solid #a52a2a;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.07);
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+#achievements .skills-container .card:hover {
+    transform: translateY(-7px);
+    border-left-color: #ff6b81;
+    box-shadow: 0 10px 22px rgba(128, 0, 0, 0.15);
+}
+
+/* Card headings */
+#achievements .card h2 {
+    color: #800000;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffe0e0;
+}
+
+/* Card descriptions */
+#achievements .card p {
+    color: #634444;
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: left;
+    margin: 0;
+}
+
+/* Biggest personal achievement */
+#achievements > .card {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding: 30px 35px;
+    background-color: #800000;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(128, 0, 0, 0.18);
+    transition: all 0.3s ease;
+}
+
+#achievements > .card:hover {
+    transform: translateY(-5px);
+    background-color: #8f2020;
+    box-shadow: 0 10px 25px rgba(128, 0, 0, 0.22);
+}
+
+#achievements > .card h2 {
+    color: white;
+    font-size: 22px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+#achievements > .card p {
+    color: #fff5f5;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+    #achievements .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    #achievements {
+        padding: 35px 5%;
+    }
+
+    #achievements h1 {
+        font-size: 29px;
+    }
+
+    #achievements .section-intro {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    #achievements .skills-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #achievements .skills-container .card {
+        padding: 22px;
+    }
+
+    #achievements .card h2 {
+        font-size: 17px;
+    }
+
+    #achievements .card p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    #achievements > .card {
+        padding: 23px;
+    }
+
+    #achievements > .card h2 {
+        font-size: 19px;
+    }
+}
+
+/* eternal sleep aka dreams*/
+
+#dreams {
+    background-color: #fff5f5;
+    min-height: 100vh;
+    padding: 50px 8%;
+    font-family: 'Poppins', sans-serif;
+    color: #3d1717;
+}
+
+/* Main Heading */
+#dreams h1 {
+    color: #800000;
+    font-size: 36px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Introduction */
+#dreams .section-intro {
+    color: #634444;
+    font-size: 14px;
+    line-height: 1.9;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+/* Cards Container */
+#dreams .skills-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Individual Cards */
+#dreams .skills-container .card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #f0cccc;
+    border-top: 5px solid #a52a2a;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.07);
+    transition: all 0.3s ease;
+}
+
+#dreams .skills-container .card:hover {
+    transform: translateY(-8px);
+    border-top-color: #ff6b81;
+    box-shadow: 0 10px 22px rgba(128, 0, 0, 0.15);
+}
+
+/* Card Headings */
+#dreams .card h2 {
+    color: #800000;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffe0e0;
+}
+
+/* Card Paragraphs */
+#dreams .card p {
+    color: #634444;
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: left;
+    margin: 0;
+}
+
+/* Five-Year Goals and Action Plan */
+#dreams > .card {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 30px 35px;
+    background-color: #800000;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(128, 0, 0, 0.18);
+    transition: all 0.3s ease;
+}
+
+#dreams > .card:hover {
+    transform: translateY(-5px);
+    background-color: #8f2020;
+    box-shadow: 0 10px 25px rgba(128, 0, 0, 0.22);
+}
+
+#dreams > .card h2 {
+    color: white;
+    font-size: 22px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+#dreams > .card p {
+    color: #fff5f5;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 1000px) {
+    #dreams .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #dreams {
+        padding: 35px 5%;
+    }
+
+    #dreams h1 {
+        font-size: 29px;
+    }
+
+    #dreams .section-intro {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    #dreams .skills-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #dreams .skills-container .card {
+        padding: 22px;
+    }
+
+    #dreams .card h2 {
+        font-size: 17px;
+    }
+
+    #dreams .card p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    #dreams > .card {
+        padding: 23px;
+    }
+
+    #dreams > .card h2 {
+        font-size: 19px;
+    }
+}
+
+/* call me, maybe? or ima kms */
+
+
+/* Contact Page */
+.contact {
+    background-color: #fff5f5;
+    padding: 50px 8% 30px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cont-page {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.cont-page h1 {
+    color: #800000;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.cont-page p {
+    color: #634444;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0 auto;
+}
+
+/* Contact Cards Container */
+.contact-container {
+    max-width: 1100px;
+    margin: 30px auto 50px;
+    padding: 0 8%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Individual Cards */
+.contact-card {
+    background-color: white;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #f0cccc;
+    border-top: 5px solid #a52a2a;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.07);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+    border-top-color: #ff6b81;
+    box-shadow: 0 10px 22px rgba(128, 0, 0, 0.15);
+}
+
+/* Card Headings */
+.contact-card h2 {
+    color: #800000;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffe0e0;
+}
+
+/* Card Paragraphs */
+.contact-card p {
+    color: #634444;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+/* Contact Links */
+.contact-card a {
+    display: inline-block;
+    color: #a52a2a;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: #ff6b81;
+    transform: scale(1.08);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact {
+        padding: 40px 5% 25px;
+    }
+
+    .cont-page h1 {
+        font-size: 30px;
+    }
+
+    .cont-page p {
+        font-size: 13px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        padding: 0 5%;
+        gap: 18px;
+    }
+
+    .contact-card {
+        padding: 23px;
+    }
+
+    .contact-card h2 {
+        font-size: 18px;
+    }
+
+    .contact-card p,
+    .contact-card a {
+        font-size: 12px;
+    }
+}
+
+/* GALLRERYYE RYS*/
+
+
+/* Gallery Page */
+.gallery {
+    background-color: #fff5f5;
+    min-height: 100vh;
+    padding: 50px 8%;
+    font-family: 'Poppins', sans-serif;
+    color: #3d1717;
+}
+
+/* Gallery Heading */
+.gallery h1 {
+    color: #800000;
+    font-size: 36px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.gallery > p {
+    color: #634444;
+    font-size: 14px;
+    line-height: 1.9;
+    text-align: center;
+    margin: 0 auto 40px;
+}
+
+/* Gallery Layout */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery h1,
+.gallery > p {
+    grid-column: 1 / -1;
+}
+
+/* Individual Memory Cards */
+.gallery > div {
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #f0cccc;
+    border-top: 5px solid #a52a2a;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.07);
+    transition: all 0.3s ease;
+}
+
+.gallery > div:hover {
+    transform: translateY(-7px);
+    border-top-color: #ff6b81;
+    box-shadow: 0 10px 22px rgba(128, 0, 0, 0.15);
+}
+
+/* Memory Titles */
+.gallery > div h3 {
+    color: #800000;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffe0e0;
+}
+
+/* Memory Images */
+.gallery > div img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    border: 2px solid #ffe0e0;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.gallery > div img:hover {
+    transform: scale(1.03);
+    border-color: #a52a2a;
+    box-shadow: 0 6px 15px rgba(128, 0, 0, 0.15);
+}
+
+/* Memory Descriptions */
+.gallery > div p {
+    color: #634444;
+    font-size: 12px;
+    line-height: 1.9;
+    text-align: left;
+    margin: 0;
+}
+
+/* Tablet Layout */
+@media (max-width: 1000px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery > div img {
+        height: 250px;
+    }
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+        padding: 35px 5%;
+        gap: 18px;
+    }
+
+    .gallery h1 {
+        font-size: 29px;
+    }
+
+    .gallery > p {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .gallery > div {
+        padding: 20px;
+    }
+
+    .gallery > div h3 {
+        font-size: 17px;
+    }
+
+    .gallery > div img {
+        height: 250px;
+    }
+
+    .gallery > div p {
+        font-size: 12px;
+    }
+}
+
+/* HEADER HERE::::::::::;;; */
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* HEADER */
+header {
+    background-color: #800000;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+/* NAVIGATION LIST */
+.nav-links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVIGATION LINKS */
+.nav-links li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    background-color: transparent;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.nav-links li a:hover {
+    background-color: #ff6b81;
+    color: #800000;
+    transform: scale(1.12);
+    box-shadow: 0 4px 10px rgba(255, 107, 129, 0.3);
+}
+
+/* CLICK EFFECT */
+.nav-links li a:active {
+    transform: scale(0.95);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .nav-links {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 500px) {
+    header {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+}
+
+/* FOOTER HERE::::::::;; */
+
+footer {
+    background-color: #800000;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+footer p {
+    margin: 4px 0;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+footer p:last-child {
+    font-size: 11px;
+    opacity: 0.85;
+}
+
+/* NAV::::::; */
+.page-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 25px;
+    background-color: #fff5f5;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+
+    scrollbar-width: thin;
+    scrollbar-color: #a52a2a #f5dada;
+}
+
+.page-navigation a {
+    flex-shrink: 0;
+    text-decoration: none;
+    color: #800000;
+    background-color: white;
+
+    padding: 10px 22px;
+    border: 1px solid #a52a2a;
+    border-radius: 25px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.page-navigation a:hover {
+    background-color: #ff6b81;
+    color: #800000;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(128, 0, 0, 0.15);
+}
+
+/* Current page */
+.page-navigation a.active {
+    background-color: #800000;
+    color: white;
+    border-color: #800000;
+    box-shadow: 0 3px 8px rgba(128, 0, 0, 0.2);
+    pointer-events: none;
+}
+
+/* Scrollbar styling */
+.page-navigation::-webkit-scrollbar {
+    height: 6px;
+}
+
+.page-navigation::-webkit-scrollbar-track {
+    background: #f5dada;
+    border-radius: 10px;
+}
+
+.page-navigation::-webkit-scrollbar-thumb {
+    background: #a52a2a;
+    border-radius: 10px;
+}
+
+.page-navigation::-webkit-scrollbar-thumb:hover {
+    background: #800000;
+}
