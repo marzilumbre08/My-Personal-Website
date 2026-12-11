@@ -137,6 +137,102 @@
     }
 }
 
+/* TABLET RESPONSIVENESS */
+@media screen and (max-width: 1024px) {
+    .home {
+        padding: 45px 6%;
+    }
+
+    .home-content {
+        max-width: 800px;
+        grid-template-columns: 190px 1fr;
+        column-gap: 25px;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .home-content h3 {
+        font-size: 17px;
+    }
+
+    .pp {
+        width: 180px;
+        height: 180px;
+    }
+
+    .home-content p {
+        font-size: 14px;
+    }
+}
+
+/* PHONE RESPONSIVENESS */
+@media screen and (max-width: 600px) {
+    .home {
+        min-height: auto;
+        padding: 40px 6%;
+    }
+
+    .home-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .home-content h1 {
+        font-size: 29px;
+        margin-bottom: 5px;
+    }
+
+    .home-content h3 {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 10px;
+    }
+
+    .pp {
+        width: 170px;
+        height: 170px;
+        margin: 10px auto;
+    }
+
+    .home-content p {
+        font-size: 13px;
+        line-height: 1.8;
+        text-align: center;
+    }
+
+    .btn {
+        margin: 15px auto;
+        font-size: 13px;
+        padding: 10px 25px;
+    }
+}
+
+/* SMALL PHONES */
+@media screen and (max-width: 400px) {
+    .home-content h1 {
+        font-size: 25px;
+    }
+
+    .home-content h3 {
+        font-size: 13px;
+    }
+
+    .pp {
+        width: 145px;
+        height: 145px;
+    }
+
+    .home-content p {
+        font-size: 12px;
+    }
+}
+
+
 /* PROFILE CONT HERE:::::::::::::;*/
 
 /* PROFILE PAGE */
@@ -238,6 +334,93 @@
         padding: 18px;
     }
 }
+
+
+/* TABLET RESPONSIVENESS */
+@media screen and (max-width: 1024px) {
+    .profile {
+        padding: 40px 6%;
+    }
+
+    .prof-page {
+        max-width: 850px;
+        padding: 35px 35px;
+    }
+
+    .prof-page h1 {
+        font-size: 33px;
+    }
+
+    .prof-page h3 {
+        font-size: 21px;
+    }
+
+    .prof-page p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+}
+
+/* PHONE RESPONSIVENESS */
+@media screen and (max-width: 600px) {
+    .profile {
+        padding: 25px 5%;
+    }
+
+    .prof-page {
+        width: 100%;
+        padding: 22px 18px;
+        border-radius: 15px;
+    }
+
+    .prof-page h1 {
+        font-size: 27px;
+        margin-bottom: 22px;
+    }
+
+    .prof-page h3 {
+        font-size: 19px;
+        margin-top: 28px;
+        margin-bottom: 15px;
+    }
+
+    .prof-page p {
+        font-size: 12px;
+        line-height: 1.8;
+        text-align: left;
+        overflow-wrap: break-word;
+    }
+
+    .prof-page h3 + p {
+        padding: 17px;
+        font-size: 12px;
+        line-height: 1.8;
+    }
+}
+
+/* SMALL PHONES */
+@media screen and (max-width: 400px) {
+    .profile {
+        padding: 20px 4%;
+    }
+
+    .prof-page {
+        padding: 20px 15px;
+    }
+
+    .prof-page h1 {
+        font-size: 24px;
+    }
+
+    .prof-page h3 {
+        font-size: 17px;
+    }
+
+    .prof-page p {
+        font-size: 11px;
+    }
+}
+
 
 /* INTERESTS HERE:::::::*/
 
